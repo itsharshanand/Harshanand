@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Harshanand Lopamudradevi Harikumar - operations, automotive service and solar projects.">
+  <title>Harshanand Lopamudradevi Harikumar | Portfolio</title>
+  <style>
+    :root { --ink:#101114; --paper:#f4f0e8; --gold:#caa664; --muted:#a9a8a5; --line:rgba(244,240,232,.18); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--ink); color:var(--paper); font-family:Arial, Helvetica, sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1180px, calc(100% - 40px)); margin:auto; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:25px 0; font-size:12px; letter-spacing:.12em; text-transform:uppercase; }
+    nav a { text-decoration:none; }
+    .brand { color:var(--gold); font-weight:800; }
+    .nav-links { display:flex; gap:20px; color:var(--muted); }
+    .hero { min-height:725px; display:grid; grid-template-columns:1.3fr .7fr; align-items:center; gap:54px; padding:50px 0 82px; border-bottom:1px solid var(--line); }
+    .eyebrow { display:flex; align-items:center; gap:11px; color:var(--gold); font-size:12px; letter-spacing:.16em; text-transform:uppercase; }
+    .eyebrow::before { content:""; display:block; height:1px; width:42px; background:var(--gold); }
+    h1 { max-width:800px; margin:20px 0 24px; font-size:clamp(52px, 8vw, 111px); line-height:.88; letter-spacing:-.07em; font-weight:800; }
+    h1 em { color:var(--gold); font-style:normal; }
+    .lede { max-width:545px; color:#d4d0c9; font-size:18px; line-height:1.6; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+    .button { display:inline-block; border:1px solid var(--gold); padding:13px 17px; color:var(--paper); text-decoration:none; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .button.gold { background:var(--gold); color:var(--ink); }
+    .portrait-box { position:relative; width:min(100%, 350px); justify-self:end; }
+    .portrait-box::before { content:""; position:absolute; inset:-20px 18px 18px -18px; border:1px solid var(--gold); border-radius:50%; opacity:.8; }
+    .portrait { position:relative; display:block; width:100%; border-radius:50%; border:8px solid var(--ink); box-shadow:0 0 0 1px var(--gold); }
+    .portrait-caption { margin:19px 0 0; color:var(--muted); font:12px/1.5 Georgia, serif; letter-spacing:.03em; text-align:right; }
+    .signal { display:grid; grid-template-columns:repeat(3,1fr); border-bottom:1px solid var(--line); }
+    .signal div { padding:25px 25px 27px 0; border-right:1px solid var(--line); }
+    .signal div+div { padding-left:25px; }
+    .signal div:last-child { border-right:0; }
+    .signal strong { display:block; color:var(--gold); font-size:30px; letter-spacing:-.05em; }
+    .signal span { color:var(--muted); font-size:12px; line-height:1.45; text-transform:uppercase; letter-spacing:.08em; }
+    section { padding:105px 0; }
+    .section-head { display:grid; grid-template-columns:.45fr 1.55fr; gap:35px; margin-bottom:52px; }
+    .section-tag { color:var(--gold); font-size:12px; letter-spacing:.15em; text-transform:uppercase; }
+    h2 { margin:0; max-width:720px; font-size:clamp(31px, 4vw, 55px); line-height:1; letter-spacing:-.055em; }
+    .field-notes { border-top:1px solid var(--line); }
+    .note { display:grid; grid-template-columns:160px 1fr .65fr; gap:24px; padding:28px 0; border-bottom:1px solid var(--line); }
+    .note-period { color:var(--gold); font:16px Georgia, serif; }
+    .note h3 { margin:0 0 7px; font-size:19px; }
+    .note p { margin:0; color:#cfcbc5; font-size:14px; line-height:1.55; }
+    .note .place { color:var(--muted); font-size:13px; line-height:1.5; }
+    .capabilities { background:var(--paper); color:var(--ink); }
+    .capabilities .section-tag { color:#96732e; }
+    .cap-grid { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid rgba(16,17,20,.18); }
+    .cap { padding:27px 24px 32px 0; border-bottom:1px solid rgba(16,17,20,.18); }
+    .cap:nth-child(3n+2), .cap:nth-child(3n+3) { padding-left:24px; }
+    .cap:nth-child(3n+1), .cap:nth-child(3n+2) { border-right:1px solid rgba(16,17,20,.18); }
+    .cap b { display:block; margin-bottom:8px; color:#96732e; font:18px Georgia, serif; }
+    .cap span { font-size:15px; line-height:1.45; }
+    .outcome { display:grid; grid-template-columns:1fr 1fr; gap:36px; border-top:1px solid var(--line); }
+    .outcome p { margin:25px 0 0; max-width:485px; color:#d3cfca; font-size:18px; line-height:1.65; }
+    .quote { margin:25px 0 0; color:var(--gold); font:clamp(25px, 3vw, 40px)/1.12 Georgia, serif; }
+    footer { padding:42px 0; border-top:1px solid var(--line); }
+    .footer-grid { display:flex; justify-content:space-between; align-items:end; gap:28px; }
+    .footer-name { font-size:30px; letter-spacing:-.05em; font-weight:800; }
+    .contact { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:14px 20px; color:var(--muted); font-size:13px; }
+    .contact a { text-decoration:none; border-bottom:1px solid transparent; }
+    .contact a:hover { color:var(--gold); border-color:var(--gold); }
+    @media (max-width:720px) {
+      .wrap { width:min(100% - 28px, 1180px); }
+      .nav-links { display:none; }
+      .hero { min-height:auto; grid-template-columns:1fr; gap:35px; padding:45px 0 66px; }
+      .portrait-box { justify-self:center; width:255px; order:-1; }
+      h1 { font-size:60px; }
+      .signal, .cap-grid { grid-template-columns:1fr; }
+      .signal div, .signal div+div, .cap:nth-child(n) { padding:20px 0; border-right:0; }
+      .section-head, .note, .outcome { grid-template-columns:1fr; gap:17px; }
+      section { padding:72px 0; }
+      .footer-grid { align-items:flex-start; flex-direction:column; }
+      .contact { justify-content:flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav aria-label="Primary navigation">
+      <a class="brand" href="#top">HLH / 2026</a>
+      <div class="nav-links"><a href="#work">Workline</a><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a></div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div>
+        <div class="eyebrow">Mechanical engineering - MEP - operations</div>
+        <h1>I turn complex work into <em>reliable motion.</em></h1>
+        <p class="lede">Harshanand Lopamudradevi Harikumar is a Mechanical Engineer with hands-on experience across automotive service, solar-PV project delivery, and high-accountability operational support. He is currently advancing into MEP practice, with a focus on HVAC design, modelling and coordination.</p>
+        <div class="hero-actions">
+          <a class="button gold" href="mailto:harshanand.lh4@gmail.com">Start a conversation</a>
+          <a class="button" href="#work">Explore the workline</a>
+        </div>
+      </div>
+      <div class="portrait-box">
+        <img class="portrait" src="harshanand-circular-portrait.png" alt="Harshanand Lopamudradevi Harikumar in a black suit">
+        <p class="portrait-caption">Mechanical Engineer - Kerala / Kuwait</p>
+      </div>
+    </header>
+
+    <div class="signal" aria-label="Professional highlights">
+      <div><strong>7+</strong><span>years across service, projects and operations</span></div>
+      <div><strong>3</strong><span>industries connected by practical problem-solving</span></div>
+      <div><strong>4</strong><span>working languages: English, Hindi, Tamil, Malayalam</span></div>
+    </div>
+
+    <section id="work">
+      <div class="section-head"><div class="section-tag">The workline</div><h2>Different environments. One operating principle: make the next move clear.</h2></div>
+      <div class="field-notes">
+        <article class="note"><div class="note-period">2024 - 2025</div><div><h3>Administrative Assistant</h3><p>Kept people, records, timekeeping and property processes moving accurately in a military-operations contract environment. Built dependable follow-through around leave, PPE requests, inventory and task alerts.</p></div><div class="place">Amentum<br>Camp Arifjan, Kuwait</div></article>
+        <article class="note"><div class="note-period">2024</div><div><h3>Sales Engineer - Solar PV</h3><p>Connected field feasibility, material and labour estimation, logistics, installation guidance and commissioning documentation for domestic, commercial and government solar projects.</p></div><div class="place">Renergy Systems India Pvt. Ltd.<br>Thiruvananthapuram, Kerala</div></article>
+        <article class="note"><div class="note-period">2023 - 2024</div><div><h3>Honda Auto Terrace Evaluator</h3><p>Translated mechanical and structural inspection into defensible trade-in values, complete documentation and customer-ready purchase agreements.</p></div><div class="place">Palace Honda<br>Kayamkulam, Kerala</div></article>
+        <article class="note"><div class="note-period">2020 - 2023</div><div><h3>Service Supervisor</h3><p>Coordinated technicians, diagnostics, estimates, warranty checks, tool readiness and customer-facing service priorities to improve workshop flow.</p></div><div class="place">Hercules Automobiles International Pvt. Ltd.<br>Maruti Suzuki, Kayamkulam</div></article>
+        <article class="note"><div class="note-period">2018 - 2019</div><div><h3>Automobile Service Advisor</h3><p>Converted customer concerns into actionable work orders, transparent estimates, organised parts requests and completed service records.</p></div><div class="place">Kumaka Automobile Services and Spare Parts Pvt. Ltd.<br>Kollam, Kerala</div></article>
+      </div>
+    </section>
+  </main>
+
+  <section class="capabilities" id="capabilities">
+    <div class="wrap">
+      <div class="section-head"><div class="section-tag">Working toolkit</div><h2>Technical awareness, operational discipline and customer trust in the same frame.</h2></div>
+      <div class="cap-grid">
+        <div class="cap"><b>Service systems</b><span>Vehicle diagnostics, maintenance coordination, repair procedures and warranty awareness.</span></div>
+        <div class="cap"><b>Project delivery</b><span>Site feasibility, cost estimation, material logistics, safety and completion documentation.</span></div>
+        <div class="cap"><b>Operations support</b><span>Database updates, timekeeping accuracy, inventory records, task planning and alerts.</span></div>
+        <div class="cap"><b>Commercial judgement</b><span>Vehicle evaluation, condition reporting, cost communication and customer service.</span></div>
+        <div class="cap"><b>Engineering foundation</b><span>B.Tech in Mechanical Engineering, University of Kerala; project work in heat-exchanger design and cost estimation.</span></div>
+        <div class="cap"><b>MEP and HVAC practice</b><span>Currently developing HVAC design, load-aware system planning, duct sizing, coordination and BIM-style modelling workflows.</span></div>
+        <div class="cap"><b>MEP software knowledge</b><span>Autodesk AutoCAD, Revit, Navisworks, DuctSizer and Carrier HAP for drafting, modelling, coordination, duct sizing and load-calculation workflows.</span></div>
+        <div class="cap"><b>Tools</b><span>SolidWorks, Microsoft Office, database management and structured problem-solving.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section>
+      <div class="section-head"><div class="section-tag">A standard of work</div><h2>Quality and speed do not have to be competitors.</h2></div>
+      <div class="outcome"><p>From a workshop floor to a solar site or an operations desk, I work where details become outcomes: a vehicle returned correctly, a project installed safely, or a team given accurate information when it matters.</p><p class="quote">“Make the process dependable, then make it better.”</p></div>
+    </section>
+  </main>
+
+  <footer id="contact"><div class="wrap footer-grid"><div><div class="footer-name">Harshanand Lopamudradevi Harikumar</div><div class="eyebrow" style="margin-top:12px;">Available for the next meaningful challenge</div></div><div class="contact"><a href="tel:+917356930602">+91 73569 30602</a><a href="mailto:harshanand.lh4@gmail.com">harshanand.lh4@gmail.com</a><a href="https://www.linkedin.com/in/harshanand-lopamudradevi-harikumar" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/red_mystery_h.s.d" target="_blank" rel="noopener">Instagram</a></div></div></footer>
+</body>
+</html>
